@@ -1,18 +1,24 @@
-# Academic Coursework & Lab Exercises
+# Academic Coursework & Data Structures Lab
 
-A repository containing academic lab assignments, class practice code, and coursework exercises for Computer Science subjects.
-
----
-
-## 📂 Contents
-
-```
-├── Array/                  # Class exercises on array operations, frequency counting, deduplication
-└── linked list/            # Singly linked list fundamental implementations in C
-```
+University coursework and lab exercises implementing fundamental patterns and linear/non-linear data structures in **C** and **C++**.
 
 ---
 
-## 📝 Details
-- **Subject Area**: Data Structures Lab & Programming Fundamentals Coursework.
-- **Language**: C
+## Repository Structure
+
+```text
+Erp-Classes/
+├── 1. Patterns/     # Pattern printing loops in C++ (9 programs)
+├── Array/           # Insertion, deletion, linear search (C++) & frequency/dedup/sum (C) (13 programs)
+├── Stack/           # Array stack, palindrome checkers, valid expression check (C) (5 programs)
+├── Queue/           # Basic queue implementation (C) (1 program)
+├── linked list/     # Singly linked list basics (C) (1 program)
+└── Tree/            # Binary tree implementation (C) (1 program)
+```
+
+---
+
+## Details
+
+- **Languages**: C and C++
+- **Focus**: Data Structures Lab & Programming Fundamentals Coursework
